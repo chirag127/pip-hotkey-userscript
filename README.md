@@ -31,3 +31,21 @@ video; otherwise the largest video on the page.
 
 ## License
 MIT.
+
+## Run and test
+There is no build step and no test suite. Install the script in a userscript
+manager and press Alt+P on a page with a video. A quick syntax check:
+
+```sh
+node --check pip-hotkey.user.js
+```
+
+Healthy output is empty with exit code 0.
+
+## Configuration
+None. The hotkey (Alt+P) and the toast text are fixed in the source.
+
+## Project layout
+- `pip-hotkey.user.js`: the whole userscript (metadata block and code).
+- `okf/`: durable project knowledge (OKF v0.3).
+- `LICENSE`: MIT.
